@@ -1,1 +1,0 @@
-Spinning up the app
