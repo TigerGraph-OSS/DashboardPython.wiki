@@ -10,9 +10,11 @@ DashboardPython is
 
 If you would like to contribute
 
-### Currently Supported Features
+### Components
 
-- asdf
+- [AntV](https://antv.vision/en)
+- [TigerGraph](https://www.tigergraph.com)
+- [Flask](https://flask.palletsprojects.com/en/1.1.x/)
 
 ### Quick Navigation
 
