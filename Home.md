@@ -16,7 +16,8 @@ If you would like to contribute
 
 ### Quick Navigation
 
-| Syntax      | Description | Test Text     |
-| :---        |    :----:   |          ---: |
-| Header      | Title       | Here's this   |
-| Paragraph   | Text        | And more      |
+| About DashboardPython      | Setup Guide | Demo    |
+| :---:        |    :----:   |         :---: |
+| ❓        | 🔧        | 📊    |
+| About DashboardPython      | Getting Started       | Demos   |
+| Introducing DashboardPython and why we built it   | A step-by-step guide to setting up DashboardPython        | Example Dashboards using DashboardPython      |
