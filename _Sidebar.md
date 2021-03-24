@@ -1,6 +1,4 @@
 - ### [[Home]]
 - ### [[Getting Started]]
-  - #### [[Installation]]
-  - #### [[Usage]]
 - ### [[Demos]]
 - ### [[FAQs]]
