@@ -1,1 +1,3 @@
-Getting Started with DashboardPython
+# Getting Started with DashboardPython
+
+- ## [Installation](Installation)
