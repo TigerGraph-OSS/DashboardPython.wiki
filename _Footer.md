@@ -1,1 +1,1 @@
-[[Home]] / [[Installation]] / Copyright © 2021 TigerGraph Inc.
+[[Home]] / [[Installation]] / [[FAQs]] Copyright © 2021 TigerGraph Inc.
