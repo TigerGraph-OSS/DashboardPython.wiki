@@ -21,5 +21,5 @@ If you would like to contribute
 | About DashboardPython      | Setup Guide | Demo    |
 | :---:        |    :----:   |         :---: |
 | ❓        | 🔧        | 📊    |
-| [About DashboardPython](/)      | [Getting Started](Installation)       | [[Demos]]   |
+| [About DashboardPython](Home)      | [Getting Started](Installation)       | [[Demos]]   |
 | Introducing DashboardPython and why we built it   | A step-by-step guide to setting up DashboardPython        | Example Dashboards using DashboardPython      |
