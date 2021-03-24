@@ -2,5 +2,5 @@
 - ### Getting Started
   - #### [[Installation]]
   - #### [[Usage]]
-_ ### [[Demos]]
+- ### [[Demos]]
 - ### [[FAQs]]
