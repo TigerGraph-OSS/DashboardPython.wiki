@@ -7,7 +7,7 @@
 ## Prerequisites
 - Python 3.8
 
-## [Installation]
+## Installation
 
 ### Step 1
 Clone the DashboardPython repository
