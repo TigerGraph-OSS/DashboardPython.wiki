@@ -1,9 +1,13 @@
 # Getting Started with DashboardPython
 
+## Contents
+1. [Installation](#installation)
+2. [Deployment](#running-dashboardPython)
+
 ## Prerequisites
 - Python 3.8
 
-## Installation
+## [Installation]
 
 ### Step 1
 Clone the DashboardPython repository
