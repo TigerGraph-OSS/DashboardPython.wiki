@@ -4,13 +4,11 @@ For a quick start, see the [README](https://github.com/TigerGraph-OSS/DashboardP
 
 ## What is DashboardPython?
 
-DashboardPython is
-
-## What is DashboardPython For?
+DashboardPython is a web application framework for creating quick and meaningful dashboards. While it was originally created for displaying community data, DashboardPython can be modified to fit the schema of any data. DashboardPython combines powerful visualization packages with simple web frameworks, giving the user the ability and freedom to design their ideal dashboard.
 
 ## Contributing
 
-If you would like to contribute
+If you would like to contribute, please submit an Issue with any ideas for potential changes or improvements. 
 
 ## Components
 
